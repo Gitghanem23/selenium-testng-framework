@@ -1,16 +1,29 @@
 [
   {
-    "email" : "anshika@gmail.com",
-    "password": "Iamking@000",
-    "product" : "ZARA COAT 3"
-
+    "email": "standard_user",
+    "password": "secret_sauce",
+    "product1": "Sauce Labs Backpack",
+    "product2": "Sauce Labs Bike Light",
+    "firstName": "Mazen",
+    "lastName": "Ghanem",
+    "postalCode": "12345"
   },
-
   {
-    "email" : "laurawebsa@gmail.com",
-    "password": "Tomodachi1",
-    "product" : "ADIDAS ORIGINAL"
-
+    "email": "standard_user",
+    "password": "secret_sauce",
+    "product1": "Sauce Labs Bolt T-Shirt",
+    "product2": "Sauce Labs Onesie",
+    "firstName": "Nicolas",
+    "lastName": "Jackson",
+    "postalCode": "54321"
+  },
+  {
+    "email": "fail_user",
+    "password": "secret_sauce",
+    "product1": "Sauce Labs Bolt T-Shirt",
+    "product2": "Sauce Labs Onesie",
+    "firstName": "Nicolas",
+    "lastName": "Jackson",
+    "postalCode": "54321"
   }
-
 ]

@@ -17,14 +17,14 @@ public class ProductCatalogue extends AbstractComponent {
         this.driver=driver;
         PageFactory.initElements(driver,this);
     }
-    @FindBy(css=".mb-3")
+    @FindBy(css=".inventory_item")
     List<WebElement> products;
 
     By spinner = By.cssSelector(".ngx-spinner-overlay");
 
-    By productsBy =By.cssSelector(".mb-3");
-    By addToCart= By.cssSelector(".card-body button:last-of-type");
-    By toastMessage=By.cssSelector("#toast-container");
+    By productsBy =By.cssSelector(".inventory_item");
+    By addToCart= By.cssSelector(".btn_inventory");
+
 
     public List<WebElement> getProductList(){
         waitForElementToAppear(productsBy);
@@ -32,7 +32,7 @@ public class ProductCatalogue extends AbstractComponent {
     }
     public WebElement getProductByName(String productName) {
         return products.stream()
-                .filter(p -> p.findElement(By.cssSelector("b"))
+                .filter(p -> p.findElement(By.cssSelector(".inventory_item_name"))
                         .getText().toLowerCase()
                         .contains(productName.toLowerCase()))
                 .findFirst()
@@ -42,8 +42,6 @@ public class ProductCatalogue extends AbstractComponent {
         WebElement prod=getProductByName(productName);
         prod.findElement(addToCart).click();
         System.out.println("Add the Product to the cart");
-        waitForElementToAppear(toastMessage);
-        waitForElementToDisappear(spinner);
     }
 
 

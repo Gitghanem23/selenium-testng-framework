@@ -11,10 +11,10 @@ import java.util.List;
 public class CartPage extends AbstractComponent {
     WebDriver driver;
 
-    @FindBy(css=".totalRow button")
+    @FindBy(id="checkout")
     WebElement checkoutEle;
 
-    @FindBy(css=".cartSection h3")
+    @FindBy(css=".cart_item .inventory_item_name")
     private List<WebElement> productTitles;
 
     private List<WebElement> cartProducts;

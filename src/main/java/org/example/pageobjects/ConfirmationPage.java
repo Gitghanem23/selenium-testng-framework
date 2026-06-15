@@ -16,7 +16,7 @@ public class ConfirmationPage extends AbstractComponent {
         PageFactory.initElements(driver,this);
 
     }
-    @FindBy(css=".hero-primary")
+    @FindBy(css = ".complete-header")
     WebElement confirmationMessage;
     public String getConfirmationMessage(){
         WebDriverWait wait = new WebDriverWait(driver, java.time.Duration.ofSeconds(10));

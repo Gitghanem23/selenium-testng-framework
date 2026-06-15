@@ -18,12 +18,12 @@ public class LandingPage extends AbstractComponent {
         PageFactory.initElements(driver,this);
         this.wait=new WebDriverWait(driver, Duration.ofSeconds(10));
     }
-    @FindBy(id="userEmail")
+    @FindBy(id="user-name")
     WebElement userEmail;
 
-    @FindBy(id="userPassword")
+    @FindBy(id="password")
     WebElement userPassword;
-    @FindBy(id="login")
+    @FindBy(id="login-button")
     WebElement submit;
 
     public ProductCatalogue loginApplication(String email,String password){
@@ -37,7 +37,7 @@ public class LandingPage extends AbstractComponent {
         return productCatalogue;
     }
     public void goTo(){
-        driver.get("https://rahulshettyacademy.com/client");
+        driver.get("https://www.saucedemo.com/");
     }
 
 }
